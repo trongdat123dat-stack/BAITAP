@@ -1,4 +1,3 @@
-
 public class Sach {
     public String masach;
     public String tensach;
@@ -7,11 +6,10 @@ public class Sach {
     public int soluong;
 
     public void inthongtinsach() {
-        System.out.println("Ma sach: " + masach);
-        System.out.println("Ten sach: " + tensach);
-        System.out.println("Tac gia: " + tacgia);
-        System.out.println("Nam xuat ban: " + namxuatban);
-        System.out.println("So luong: " + soluong);
+        system.out.println ("Ma Sach la: " + maSach);
+        system.out.println ("ten Sach la: " + tensach);
+        system.out.println ("tac gia la: " + tacgia);
+        system.out.println ("nam Xuat Ban :" + namxuatban);
+        system.out.println ("So Luong :" + soluong);
     }
 }
-

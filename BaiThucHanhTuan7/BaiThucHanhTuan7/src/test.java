@@ -1,30 +1,26 @@
 import java.util.ArrayList;
-
 public class test {
-    public static void main(String[] args) {
-
-        ArrayList<Sach> dsSach = new ArrayList<>();
-
+    public static void main (String args) {
+        ArrayList <Sach> dsSach = new ArrayList<>();
         Sach Hoa = new Sach();
         Hoa.masach = "001";
-        Hoa.tensach = "Ket cau nguyen tu";
-        Hoa.tacgia = "Nguyen Van A";
-        Hoa.namxuatban = 2020;
-        Hoa.soluong = 5;
-
-        Sach Ly = new Sach();
-        Ly.masach = "002";
-        Ly.tensach = "Vat ly dai cuong";
-        Ly.tacgia = "Nguyen Van B";
-        Ly.namxuatban = 2022;
-        Ly.soluong = 10;
+        Hoa.tensach = "Hoa Hoc 12";
+        Hoa.tacgia = "Nguyen Dat";
+        Hoa.namxuatban = 2007;
+        Hoa.soluong = 50;
+        Sach Toan = new Sach();
+        Toan.masach = "002";
+        Toan.tenSach = "Toan 12";
+        Toan.tacgia = "Nguyen Van Trong Dat";
+        Toan.namxuatban = 2007;
+        Toan.soluong = 12;
 
         dsSach.add(Hoa);
-        dsSach.add(Ly);
+        dsSach.add(Toan);
 
-        for (int i = 0; i < dsSach.size(); i++) {
+        for (i=1; i<= dsSach.size(); i++) {
             dsSach.get(i).inthongtinsach();
-            System.out.println("----------------");
+            system.out.println("\n");
         }
     }
 }

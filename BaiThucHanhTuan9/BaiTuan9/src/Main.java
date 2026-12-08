@@ -1,9 +1,12 @@
 import java.util.ArrayList;
 import java.util.Scanner;
 
-class Sach {
+interface IThanhTien {
+    public double tinhThanhTien();
+}
+abstract class Sach implements IThanhTien {
     protected String maSach;
-    protected String ngayNhap; // Định dạng dd/mm/yyyy
+    protected String ngayNhap; 
     protected double donGia;
     protected int soLuong;
     protected String nhaXuatBan;
@@ -44,9 +47,6 @@ class Sach {
                 maSach, ngayNhap, donGia, soLuong, nhaXuatBan);
     }
 
-    public double tinhThanhTien() {
-        return soLuong * donGia;
-    }
 }
 
 class SachGiaoKhoa extends Sach {
